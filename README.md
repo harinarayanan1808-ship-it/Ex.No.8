@@ -1,55 +1,228 @@
-## Exp 8: Reproducing an Image Using Prompts for Image Generation
+# EXP.NO.8 – REPRODUCING AN IMAGE USING PROMPTS FOR IMAGE GENERATION
 
-# Date :
-# Reg. No. 
+## NAME : HARINARAYANAN A
 
-## Aim:
-To demonstrate the ability of text-to-image generation tools to reproduce an existing image by crafting precise prompts. The goal is to identify key elements within the image and use these details to generate an image as close as possible to the original.
+## REGISTER NO: 212225230090
 
-## Procedure:
-1.	Analyze the Given Image:
-○	Examine the image carefully, noting key elements such as:
-■	Objects/Subjects (e.g., people, animals, objects)
-■	Colors (e.g., dominant hues, contrasts)
-■	Textures (e.g., smooth, rough, glossy)
-■	Lighting (e.g., bright, dim, shadows)
-■	Background (e.g., outdoor, indoor, simple, detailed)
-■	Composition (e.g., focal points, perspective)
-■	Style (e.g., realistic, artistic, cartoonish)
-2.	Create the Basic Prompt:
-○	Write an initial, simple description of the image. For example, if the image shows a landscape, the prompt could be "A serene landscape with mountains and a river."
-3.	Refine the Prompt with More Detail:
-○	Add specific details such as colors, mood, and time of day. For example: "A serene landscape during sunset with purple mountains, a calm river reflecting the colors of the sky, and a few trees along the shore."
-4.	Identify Style and Artistic Influences:
-○	If the image has a particular style (e.g., impressionist painting, realistic photography, minimalistic), include that in the prompt. For example: "A serene landscape in the style of a watercolor painting with soft, blended colors."
-5.	Adjust and Fine-tune:
-○	Refine the prompt further by adding specific instructions about elements like textures, weather conditions, or any other distinctive features in the image. For example: "A serene landscape during sunset with purple mountains, a calm river reflecting the colors of the sky, a few trees along the shore, and soft, pastel tones in the clouds."
-6.	Generate the Image:
-○	Use the crafted prompt to generate the image in a text-to-image model (e.g., DALL·E, Stable Diffusion, MidJourney).
-7.	Compare the Generated Image with the Original:
-○	Assess how closely the generated image matches the original in terms of colors, composition, subject, and style. Note the differences and refine the prompt if necessary.
-## Tools/LLMs for Image Generation:
-●	DALL·E (by OpenAI): A text-to-image generation tool capable of creating detailed images from textual prompts.
-○	Website: DALL·E
-●	Stable Diffusion: An open-source model for generating images from text prompts, known for its flexibility and customizable outputs.
-○	Website: Stable Diffusion
-●	MidJourney: A popular AI tool for generating visually striking and creative images based on text descriptions.
-○	Website: MidJourney
-## Instructions:
-1.	Examine the Given Image: Study the image to understand its key features—objects, colors, lighting, composition, and any stylistic choices.
-2.	Write the Basic Prompt: Start with a simple description of the primary elements in the image (e.g., "A sunset over a mountain range").
-3.	Refine and Add Details: Improve the prompt by incorporating specifics like colors, shapes, textures, and style (e.g., "A sunset over purple mountains, with a golden sky and a calm river flowing through the valley").
-4.	Use the Selected Tool: Choose an image generation model (e.g., DALL·E, Stable Diffusion, or MidJourney) and input the refined prompt.
-5.	Iterate and Adjust: If the initial result isn't quite right, adjust the prompt further based on the differences observed between the generated and original image.
-6.	Save and Document: Save the generated image and document your prompt alongside any observations on how the output compares to the original.
-## Deliverables:
-1.	The Original Image: Provided image for reference.
-2.	The Final Generated Image: The image created using your refined prompt.
-3.	Prompts Used: The text prompts created during the experiment.
-4.	Comparison Report: A report highlighting the differences and similarities between the original and generated images, along with any adjustments made to the prompt.
+## AIM
 
-## Conclusion:
-By using detailed and well-crafted prompts, text-to-image generation models can be effective in reproducing an image closely. The quality of the generated image depends on how accurately the prompt describes the image's key elements. The experiment demonstrates the importance of prompt refinement and iteration when working with AI tools to achieve desired outcomes. With practice, the model can generate images that closely match real-world visuals, which is useful for creative and practical applications.
+To demonstrate how text-to-image generation tools can reproduce an existing image by analyzing its visual features and creating precise, descriptive prompts. The experiment focuses on prompt refinement and comparison of the generated image with the original.
+
+---
+
+## PROCEDURE
+
+1. **Analyze the Original Image**
+
+   * Identify the main objects or subjects.
+   * Observe colors, textures and shapes.
+   * Study the lighting and shadows.
+   * Examine the background and composition.
+   * Identify the artistic or visual style.
+
+2. **Create a Basic Prompt**
+
+   * Describe the main subject and environment using simple words.
+
+3. **Refine the Prompt**
+
+   * Add details about color, lighting, position, background, mood, texture and perspective.
+
+4. **Specify the Style**
+
+   * Mention whether the image should be realistic, cinematic, artistic, cartoon-style, CGI, etc.
+
+5. **Generate the Image**
+
+   * Enter the refined prompt into an AI image-generation tool.
+
+6. **Compare the Results**
+
+   * Compare the generated image with the original based on subject, colors, composition, lighting and style.
+
+7. **Improve the Prompt**
+
+   * Modify the prompt according to the differences and generate the image again.
+
+---
+
+## TOOLS USED
+
+* Stable Diffusion
+* Midjourney
+
+---
+
+# EXAMPLE 1 – MINIMALIST JAPANESE TEA ROOM
+
+## Analysis of the Target Image
+
+The target image represents a peaceful and minimalist Japanese tea room. The room contains natural wooden elements, a shoji screen, a tatami floor and a small bonsai tree. Soft daylight enters through the screen, creating a calm and balanced atmosphere.
+
+### Key Features
+
+* **Objects:** Bonsai tree, ceramic tea set, tatami floor and shoji screen.
+* **Colors:** Light brown, cream, white and subtle green.
+* **Lighting:** Soft and diffused natural daylight.
+* **Textures:** Woven tatami, smooth wood, textured paper and ceramic.
+* **Composition:** Symmetrical and spacious interior with a low camera angle.
+* **Style:** Minimalist Japanese interior and photorealistic CGI.
+
+## Prompts Used – Example 1
+
+### Basic Prompt
+
+```text
+A minimalist Japanese tea room with a bonsai tree.
+```
+
+### Refined Prompt
+
+```text
+A minimalist Japanese tea room with light wooden walls,
+a traditional tatami floor, a small bonsai tree and a
+ceramic tea set, illuminated by soft natural daylight.
+```
+
+### Final Prompt
+
+```text
+Photorealistic minimalist Japanese tea room, traditional
+tatami flooring, light natural pine wood walls, large shoji
+screen allowing soft diffused daylight, one small elegant
+bonsai tree and a simple handmade ceramic tea set, clean
+symmetrical composition, low floor-level perspective,
+wabi-sabi aesthetic, calm peaceful atmosphere, realistic
+textures, high-detail architectural CGI, no unnecessary
+decorations or furniture.
+```
+
+# Output: <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/2458dd34-5d84-460c-8228-28d07d81db4e" />
 
 
-## IMAGES: (CHOOSE ANY TWO BELOW AND REPRODUCE)
+## Comparison Report – Example 1
+
+* **Subject:** The main elements such as the tea room, bonsai and tea set were reproduced successfully.
+* **Color:** Natural wood and cream tones were closely matched.
+* **Lighting:** Soft daylight was successfully represented.
+* **Composition:** The minimalist arrangement was maintained.
+* **Difference:** Small variations may occur in the exact placement and shape of objects.
+
+**Overall:** The final prompt produced a result with high visual similarity because specific details about materials, lighting and composition were included.
+
+---
+
+# EXAMPLE 2 – FUTURISTIC CITY AT NIGHT
+
+## Analysis of the Target Image
+
+The second target image represents a futuristic city at night. Tall skyscrapers, glowing advertisements and flying vehicles create a modern science-fiction environment. The scene contains reflective roads and colorful artificial lighting.
+
+### Key Features
+
+* **Objects:** Tall buildings, flying vehicles, roads and digital billboards.
+* **Colors:** Blue, purple, cyan and pink neon lights.
+* **Lighting:** Strong neon lighting with reflections on wet surfaces.
+* **Textures:** Glass buildings, metallic vehicles and wet roads.
+* **Composition:** Wide-angle city view with tall buildings extending into the distance.
+* **Style:** Cinematic, futuristic and photorealistic.
+
+## Prompts Used – Example 2
+
+### Basic Prompt
+
+```text
+A futuristic city at night with tall buildings and neon lights.
+```
+
+### Refined Prompt
+
+```text
+A futuristic city at night with tall glass skyscrapers,
+bright neon signs, flying vehicles and wet roads reflecting
+blue and purple lights.
+```
+
+### Final Prompt
+
+```text
+Cinematic photorealistic futuristic city at night, enormous
+glass skyscrapers covered with glowing holographic billboards,
+flying vehicles moving between buildings, wet reflective
+streets, blue, cyan, purple and pink neon lighting, light
+mist in the atmosphere, detailed metallic surfaces, wide-angle
+perspective, deep urban background, dramatic reflections,
+high-detail science-fiction environment, realistic lighting
+and depth.
+```
+
+# Output: <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/4a6bda07-e280-47d5-b4bd-bfff4e8e81b5" />
+
+## Comparison Report – Example 2
+
+* **Subject:** Skyscrapers, vehicles and neon signs were successfully represented.
+* **Color:** The blue, purple and pink neon palette was closely reproduced.
+* **Lighting:** Neon illumination and road reflections were clearly visible.
+* **Composition:** The wide-angle futuristic city view was maintained.
+* **Difference:** The number and design of buildings or vehicles may vary between generations.
+
+**Overall:** Adding details about lighting, colors, reflections and camera perspective significantly improved the similarity of the generated image.
+
+---
+
+# PROMPT REFINEMENT PROCESS
+
+```text
+Original Image
+      ↓
+Visual Analysis
+      ↓
+Basic Prompt
+      ↓
+Add Colors & Objects
+      ↓
+Add Lighting & Texture
+      ↓
+Add Style & Composition
+      ↓
+Generate Image
+      ↓
+Compare with Original
+      ↓
+Refine Prompt
+      ↓
+Final Image
+```
+
+---
+
+## OBSERVATIONS
+
+1. A simple prompt generally produces a broad interpretation of the image.
+2. Adding specific objects improves the accuracy of the generated image.
+3. Describing colors and lighting helps reproduce the visual appearance.
+4. Style-related keywords improve the artistic characteristics.
+5. Camera angle and composition are useful for obtaining a closer layout.
+6. Repeated prompt refinement improves the final result.
+
+---
+
+## DELIVERABLES
+
+1. Original reference image.
+2. Generated image.
+3. Basic prompt.
+4. Refined prompt.
+5. Final prompt.
+6. Comparison of original and generated images.
+7. Observations and modifications made during prompt refinement.
+
+---
+
+## CONCLUSION
+
+The experiment demonstrated the use of text-to-image generation tools for reproducing existing images through prompt engineering. By analyzing the subject, colors, lighting, textures, composition and style, increasingly detailed prompts were created. The experiment showed that **specific and well-structured prompts produce images that are more visually similar to the target image**.
+
+## RESULT
+
+The reproduction of the selected images using refined prompts was successfully demonstrated. The generated outputs were compared with the original images, and prompt refinement was used to improve their visual similarity.
